@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Whale Girl Guilt Meter · AI answer tentativeness",
+    "description": "DeepSeek Harness (DSH) plugin that adds a Whale Girl guilt-index badge with meme cards under every completed answer. Local text rules scan for hedge words (maybe, perhaps, it depends), evasive phrasing and unsourced claims (studies show, experts say), then show a 0–100 score with a five-level label (Rock solid / A bit guilty / Backing away slowly / Sweating guilt / Guilt dehydration), the matched phrases and a reminder to verify. Clicking the badge expands a whale-girl meme card with a snarky caption and a whale-girl translation; run /guilt [turn] for a text report. The scan is only a text-level hint, does not judge whether an answer is true, makes no extra model calls and sends no network requests; matches can be false positives, so treat the score as fun and a prompt to verify.",
+    "detail": "docs/DETAIL.md"
+  }
+}

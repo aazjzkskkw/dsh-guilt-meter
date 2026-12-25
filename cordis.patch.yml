@@ -1,0 +1,4 @@
+- insert:
+    - id: guilt-meter
+      name: 'dsh-guilt-meter'
+      config: {}

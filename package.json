@@ -1,0 +1,92 @@
+{
+  "name": "dsh-guilt-meter",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness (DSH) plugin: adds a Whale Girl guilt-index badge with meme cards under every completed answer. Local text rules scan hedging words, evasive phrasing and unsourced claims, then show a 0–100 score, matched phrases and a verify reminder. No extra model calls or network requests.",
+  "keywords": [
+    "deepseek-harness",
+    "deepseek",
+    "deepseek-plugin",
+    "dsh",
+    "dsh-plugin",
+    "dsh-guilt-meter",
+    "guilt-index",
+    "guilt-meter",
+    "ai-guilt",
+    "ai-answer-quality",
+    "hedging-detector",
+    "uncertainty-detector",
+    "big-fat-fish",
+    "whale-girl",
+    "whale-girl-plugin",
+    "鲸鱼娘",
+    "大肥鱼",
+    "meme",
+    "梗图",
+    "hedging",
+    "uncertainty",
+    "fact-check",
+    "verify",
+    "心虚指数",
+    "AI 心虚",
+    "模糊词",
+    "无来源断言",
+    "核实",
+    "DSH 插件推荐",
+    "DeepSeek Harness 插件"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.webp",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "projection.js",
+    "guilt.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.webp",
+    "assets",
+    "docs",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "Wang Siyu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aazjzkskkw/dsh-guilt-meter.git"
+  },
+  "homepage": "https://github.com/aazjzkskkw/dsh-guilt-meter#readme",
+  "bugs": {
+    "url": "https://github.com/aazjzkskkw/dsh-guilt-meter/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/guilt.test.mjs",
+    "embed:assets": "node scripts/embed-whale-assets.mjs"
+  }
+}
